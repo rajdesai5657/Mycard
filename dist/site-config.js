@@ -1,0 +1,1 @@
+window.IDENTITY_PUBLIC_URL = "";
