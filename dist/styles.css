@@ -88,6 +88,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .page-shell { padding: 35px 20px 25px; }
   .identity-card { padding: 33px 26px 0; }
   .card-rule-bottom { margin: 0 -26px; }
+  .social-row { gap: 12px; }
   .card-header { margin-top: 12px; }
   .identity { padding: 51px 0 39px; }
   .overline { margin-bottom: -5px; font-size: clamp(35px, 10.2vw, 49px); }

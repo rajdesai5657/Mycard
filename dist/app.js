@@ -33,6 +33,7 @@ document.getElementById('save-contact').addEventListener('click', () => {
     'TITLE:Engineer · Builder · Researcher', 'ADR;TYPE=WORK:;;;;Kolhapur;Maharashtra;India',
     'TEL;TYPE=CELL:+917038282246', `EMAIL;TYPE=INTERNET:${email}`,
     'URL:https://www.linkedin.com/in/rajvardhan-desai-90a713346', 'URL:https://github.com/rajdesai5657',
+    'URL:https://www.instagram.com/raj_desai.12?avpt=YTZoY2djYTZxdXZ3&utm_source=qr',
     'URL:https://rajvardhan-hud.preview.emergentagent.com/?utm_source=share', 'END:VCARD'
   ];
   const file = new Blob([lines.join('\r\n') + '\r\n'], { type: 'text/vcard;charset=utf-8' });
